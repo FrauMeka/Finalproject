@@ -1,3 +1,4 @@
+
 import streamlit as st
 import pandas as pd
 import sqlite3
@@ -91,6 +92,7 @@ elif page == "Model Comparison":
     st.dataframe(results)
 
     st.image("charts/model_comparison.png")
+
     st.subheader("Confusion Matrix")
 
     st.image("charts/confusion_matrix.png")
@@ -99,6 +101,7 @@ elif page == "Model Comparison":
         "The confusion matrix shows correct "
         "and incorrect model predictions."
     )
+
     st.success("Selected model: Logistic Regression")
 
     st.write(
